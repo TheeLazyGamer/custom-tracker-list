@@ -2540,6 +2540,8 @@ http://sparkle.ghostchu-services.top:443/announce
 
 http://speedtest.iperson.xyz:6969/announce
 
+http://static.nyap2p.com:8080/announce
+
 http://sugoi.pomf.se/announce
 
 http://sukebei.tracker.wf:8888/announce
@@ -4116,8 +4118,6 @@ https://track3r.site:443/announce
 
 https://tracker-zhuqiy.dgj055.icu/announce
 
-https://tracker-zhuqiy.dgj055.icu:443/announce
-
 https://tracker-zhuqiy.xn--1r3au8b.space/announce
 
 https://tracker-zhuqiy.xn--1r3au8b.space:443/announce
@@ -4691,6 +4691,8 @@ https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
 
 https://ttracker.just-h.party:443/announce
+
+https://tycho.sytes.net/announce
 
 https://tycho.sytes.net:443/announce
 
