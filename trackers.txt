@@ -4722,6 +4722,8 @@ https://w.wwwww.wtf:443/announce
 
 https://wolf.parrot.run/announce
 
+https://wolf.parrot.run:443/announce
+
 https://wsad.run.place/announce
 
 https://wsad.run.place:443/announce
