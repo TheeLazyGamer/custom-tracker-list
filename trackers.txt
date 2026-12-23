@@ -6,8 +6,6 @@ http://00.xxtor.com:443/announce
 
 http://004430.xyz/announce
 
-http://004430.xyz:80/announce
-
 http://0123456789nonexistent.com/announce
 
 http://0123456789nonexistent.com:80/announce
