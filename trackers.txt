@@ -8034,6 +8034,8 @@ udp://us-tracker.publictracker.xyz:6969/announce
 
 udp://utracker.ghostchu-services.top:6969/announce
 
+udp://utracker.pbh-btn.com:6969/announce
+
 udp://v1046920.hosted-by-vdsina.ru:6969/announce
 
 udp://v2.iperson.xyz:6969/announce
