@@ -4284,6 +4284,8 @@ https://tracker.dutchtracking.nl:80/announce
 
 https://tracker.edoardocolombo.eu:6969/announce
 
+https://tracker.enitin.xyz/announce
+
 https://tracker.enitin.xyz:443/announce
 
 https://tracker.ex.ua/announce
